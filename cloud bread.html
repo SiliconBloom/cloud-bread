@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云彩面包</title>
+    <style>
+        .cloud {
+            height: 200px;
+            width: 400px;
+            overflow: hidden;
+            position: relative;
+            top: 20px;
+            left: 50%;
+            right: 50%;
+        }
+
+        .cloud img {
+            width: 100%;
+        }
+
+        .cloud h1 {
+            color: #d6b263;
+            position: absolute;
+            top: 35%;
+            left: 25%;
+            float: left;
+        }
+
+        .cloud:hover img {
+            transform: scale(1.2, 1.2);
+        }
+
+        .cloud:hover h1 {
+            transform: translate(0, 0);
+        }
+
+        .cloud img,
+        h1 {
+            transition: all 1s ease;
+        }
+
+        .cloudbread {
+            text-align: center;
+            height: 200px;
+            width: 200px;
+            margin: 10px 50%;
+        }
+
+        .cloudbread:hover {
+            box-shadow: 5px 5px 20px 0px #3a3434;
+            transform: translate(5px, -5px) scale(1.1);
+        }
+
+        /*div a {
+            background:linear-gradient(to right bottom,#ade28b,#FFFFFF);
+            height: 40px;
+            width: 100px;
+            margin: 50% 50%;
+        }*/
+        .windmill {
+            margin: 30px 30px;
+            width: 20px;
+            height: 20px;
+            border-radius: 20px;
+            transition: all 2s ease;
+        }
+
+        .windmill:hover {
+            width: 20px;
+            height: 20px;
+            transform: rotate(360deg);
+        }
+
+        body {
+            background: linear-gradient(to right, #e3d96b, #caac59, #e3d96b)
+        }
+
+        p {
+            text-indent: 32px;
+        }
+
+        .character-grid {
+            display:flex;
+            background-color: #dbd287;
+            justify-content: center;
+            /*display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));*/
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .character-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .character-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .character-img {
+            width: 100px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .character-info {
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cloudbread">
+        <a href="https://www.baidu.com/link?url=I0xX2P3Zab-hbtOcMXqCLswtY6uzba_gOuLu1tlHPjkZ-nSK-vHGNW6YC4k2k6SqLrBY9qob7W-1G2Jl4Ig_fpycXyjN-mPw1VffhYSRNl7&wd=&eqid=e6987b9e001e88cc000000066885d0b7"
+            target="_blank">
+            <img src="https://img2.baidu.com/it/u=3263993813,158361071&fm=253&app=138&f=JPEG?w=800&h=865" alt="云彩面包"
+                width="400px">
+        </a>
+    </div>
+
+    <div class="cloud">
+        <h1>
+            云彩面包
+        </h1>
+        <img src="https://img2.baidu.com/it/u=1726390730,3064294815&fm=253&fmt=auto&app=138&f=JPG?w=698&h=371" alt="云彩">
+    </div>
+
+    <div class="windmill">
+        <a href="https://www.baidu.com/link?url=rqPB17XQc0fdkH59rAOxNS9ZjfnjCnuOR36isOsRWzkFInYUswFq7Ig8j1WVosdz_naa01tGliy11IM9tMERja&wd=&eqid=dd3256a30018a7b2000000066885ee83"
+            target="_blank">
+            <img src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fcbu01.alicdn.com%2Fimg%2Fibank%2FO1CN01L54F7Q1rRg1Mlr38y_%21%212206836405628-0-cib.jpg&refer=http%3A%2F%2Fcbu01.alicdn.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1756186958&t=eae16a8fed7aad242fc5004c8ce6d69e"
+                alt="风车" width="50px">
+        </a>
+    </div>
+    <p>简介：《云彩面包》是中国首部3D立体剪纸艺术动画片。《云彩面包》是一部幼教类题材动画，由常州市广播电视台旗下江苏卡龙动画影视传媒股份有限公司创意制作，林世仁执导，罗玉婷、骆妍倩、沈达威等配音 </p>
+    <p>故事主人公宏贝和宏西是两只善良、可爱的小猫，他们吃了妈妈做的“云彩面包”便可以飞起来，去帮助社区里需要帮助的邻居和朋友。妙趣横生的故事情节把观众带入了纯真美好的童年生活。</p>
+    <div class="character-grid">
+        <div class="character-card">
+            <img src="https://p6-bk.byteimg.com/tos-cn-i-mlhdmxsy5m/2ad51f8866c742d3ba46df3f921b2e7c~tplv-mlhdmxsy5m-q75:0:0.image"
+                alt="宏贝" class="character-img">
+            <div class="character-info">
+                <h2>宏贝</h2>
+                <p>黄色的猫，是宏西的姐姐。</p>
+            </div>
+        </div>
+        <div class="character-card">
+            <img src="https://p6-bk.byteimg.com/tos-cn-i-mlhdmxsy5m/c21786701d614e149cce380e898c01ee~tplv-mlhdmxsy5m-q75:0:0.image"
+                alt="宏西" class="character-img">
+            <div class="character-info">
+                <h2>宏西</h2>
+                <p>灰色的猫，是宏贝的弟弟。</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
